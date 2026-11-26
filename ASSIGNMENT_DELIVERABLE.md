@@ -7,7 +7,7 @@
 | Source code and setup README | `application/`, `database/schema.sql`, and `readme.rst` |
 | SQL schema and sample records | `database/schema.sql` |
 | ER diagram and relationships | Section 1 below |
-| Business assumptions and policy questions | Sections 6  |
+| Business assumptions | Sections 3  |
 
 The implementation uses PHP, CodeIgniter 3, MySQL, and Apache/XAMPP.
 
